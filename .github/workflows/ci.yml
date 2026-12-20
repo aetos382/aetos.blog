@@ -40,7 +40,7 @@ jobs:
       - run: npm run build
       # Publish only what is built from main (pushes, or manual runs on main).
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist
 
